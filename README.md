@@ -25,7 +25,7 @@
   <a href="https://www.linkedin.com/in/akm-tanzir-ahmed"><img src="https://img.shields.io/badge/LinkedIn-AKM%20Tanzir%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://iamtanzir.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-00FF88?style=for-the-badge&logo=google-chrome" alt="Portfolio"></a>
   <a href="https://twitter.com/tanzir786"><img src="https://img.shields.io/badge/Twitter-@tanzir786-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter"></a>
-  <a href="mailto:tanzir.iu@gmail.com"><img src="https://img.shields.io/badge/Email-tanzir.iu@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"></a>
+  <a href="mailto:tanzir@duck.com"><img src="https://img.shields.io/badge/Email-tanzir@duck.com-EA4335?style=for-the-badge&logo=duck" alt="Email"></a>
   <a href="https://www.supportkori.com/tanzirahmed"><img src="https://img.shields.io/badge/%E2%98%95%20Support%20for%20Buying%20Coffee-SupportKori-FF813F?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Support for Buying Coffee"></a>
 </p>
 
