@@ -31,6 +31,26 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/bd-clock.svg README.md
-          git commit -m "🕐 Auto-update Live Digital Clock" || exit 0
-          git push
+          # The Cloudflare Worker cron pushes README changes every ~30s, so a
+          # plain `git push` gets rejected as non-fast-forward. Re-sync with
+          # origin, regenerate, and retry instead of failing the run.
+          for attempt in 1 2 3 4 5 6 7 8; do
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/clock.mjs > assets/bd-clock.svg
+            node scripts/bust-cache.mjs
+            git add assets/bd-clock.svg README.md
+            if git diff --cached --quiet; then
+              echo "No changes to commit."
+              exit 0
+            fi
+            git commit -m "🕐 Auto-update Live Digital Clock"
+            if git push origin HEAD:main; then
+              echo "Pushed successfully on attempt $attempt."
+              exit 0
+            fi
+            echo "Push rejected (origin advanced), retrying attempt $attempt/8..."
+            sleep 2
+          done
+          echo "Could not push after 8 attempts."
+          exit 1
