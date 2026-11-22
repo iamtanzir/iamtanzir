@@ -45,6 +45,6 @@
 
   <!-- 3rd Text (Blue) -->
   <g clip-path="url(#clip3)">
-    <text x="50%" y="60" font-family="'Fira Code', 'Courier New', monospace" font-weight="bold" font-size="28" text-anchor="middle" fill="#3B82F6">Experience Industrial ERPs &amp; KPI Monitoring System</text>
+    <text x="50%" y="60" font-family="'Fira Code', 'Courier New', monospace" font-weight="bold" font-size="24" text-anchor="middle" fill="#3B82F6">Experience Industrial ERPs &amp; KPI Monitoring System</text>
   </g>
 </svg>
