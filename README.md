@@ -5,12 +5,12 @@
 
 <!-- Custom RGB Sequential Typing Animation (Same Line) -->
 <p align="center">
-  <img src="assets/rgb-typing.svg?v=1795772995235" alt="Sequential RGB Typing Animation" width="800" />
+  <img src="assets/rgb-typing.svg?v=1795773055152" alt="Sequential RGB Typing Animation" width="800" />
 </p>
 
 <!-- LIVE MINI DIGITAL CLOCK -->
 <p>
-  <img src="https://live-clock.tanzir-ahmed.workers.dev/?v=1795772995235" alt="Live Dhaka Digital Clock" width="350" />
+  <img src="https://live-clock.tanzir-ahmed.workers.dev/?v=1795773055152" alt="Live Dhaka Digital Clock" width="350" />
 </p>
 
 <!-- CI STATUS -->
