@@ -111,12 +111,12 @@ Outside of the day job, I build tools that scratch my own itch: a laundry ERP, a
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamtanzir&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=ffffff" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamtanzir&theme=radical" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamtanzir&theme=radical&hide_border=true&background=0D1117&stroke=00FF88&ring=00FF88&fire=00FF88&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00FF88&sideLabels=ffffff&dates=ffffff" width="48%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamtanzir&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=ffffff" width="40%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamtanzir&theme=radical" width="40%" />
 </div>
 
 ---
@@ -129,8 +129,6 @@ Outside of the day job, I build tools that scratch my own itch: a laundry ERP, a
 | **FREE-Payment-Gateways** | Free payment-gateway integration reference | [Live →](https://free-payment-gateways.vercel.app) |
 | **Mr.Robot** | Automation / tooling web app | [Live →](https://mrrobot.vercel.app) |
 | **Digital Note** | Lightweight digital note-taking app | [Live →](https://digital-note.vercel.app) |
-
-> লিংকগুলো পোর্টফোলিও সাইট থেকে নেওয়া — ডিপ্লয়মেন্ট URL ভিন্ন হলে শুধরিয়ে নিন।
 
 ---
 
